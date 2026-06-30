@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5b0180/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5b0180/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金籙祈禱晚朝儀
+  date: '2015-08-29 00:12:19.086968'
+  source:
+    repository: kanripo
+    path: KR5b0180
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5b0180_000-ZTDZ.yaml, hash: 'sha256:c8ae5aeb7105e3978d5cf09a1f6b69c12bb5873422ead10fdad71f294b8ddae6'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5b0180_000-ZTDZ.markers.yaml, hash: 'sha256:3cc3dea456b89e882b126bb26c9e7d4a1062decceb37842a285b4495e634b990'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5b0180_SJB_000-090097a
+    span:
+    - body
+    - 0
+    - 1535
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:5060d1d1294eb33297d1e3089d1dc2c3c1bb49b620b9017ba67c45de3b864a78
